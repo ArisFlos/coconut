@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 打包输出
+dist/
+build/
+
+# 环境密钥
+.env
+.env.*
+
+# 日志
+*.log
+
+# IDE配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
